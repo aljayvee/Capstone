@@ -1,0 +1,86 @@
+Functional Requirements Definition
+
+A requirements documentation outlines the features and functions of the proposed system to ensure clear communication throughout the development process. This section presents the functional requirements structured logically in CRUD order (Create, View, Update, Search) and focuses strictly on frontend visual behaviors that will be documented in prototype screenshots.
+
+Dashboard Module
+The Dashboard Module offers the Owner a comprehensive macroscopic view of operations, providing analytical data to gauge business health instantaneously.
+REQ001. The system shall display daily-to-yearly aggregated transaction volumes, real-time rider operational statuses, and a live financial breakdown of the Sugo Share and Rider Share revenue.
+
+User Management Module
+The User Management Module outlines how the Owner can securely control access by categorizing personnel into distinct roles.
+REQ002. The system shall allow the Owner to create user accounts assigning specific system roles (Owner, Dispatcher, Rider).
+REQ003. The system shall display a comprehensive tabular list of all registered administrative and operational users.
+REQ004. The system shall allow the Owner to securely update user profile information and credentials.
+REQ005. The system shall allow the Owner to update operational account statuses by toggling between active and inactive states.
+REQ006. The system shall provide structured search functionality enabling the Owner to dynamically search and filter the user list by name, username, or role.
+
+Service Type Module
+The Service Type Module allows the Owner to strictly manage service rules, distances, and verification logic.
+REQ007. The system shall allow the Owner to add customized threshold configurations for base rates, distance increments, multiple store limits, grocery commissions, and tiered Non-COD limits.
+REQ008. The system shall display the backend and rider-facing granular fee breakdowns summarizing totals for errands based on configured algorithms.
+REQ009. The system shall allow the Owner to update the specific numerical values of service rates, surcharges, commissions, and Non-COD processing fees.
+
+Merchant Category Module
+This module allows the Owner to construct a hierarchical database of pre-registered establishments, streamlining dispatcher and customer order flows.
+REQ010. The system shall allow the Owner to create unified merchant categories and add new merchants.
+REQ011. The system shall display the comprehensive list of organized merchant categories and operational merchants.
+REQ012. The system shall allow the Owner to update existing merchant information and toggle merchant visibility by enabling an active/inactive status.
+REQ013. The system shall provide structured search functionality enabling dispatchers and customers to dynamically query available merchants.
+
+Tracking Management Module
+The Tracking Management Module harnesses geolocation capabilities to supply map-based insights continuously to both internal operators and external customers.
+REQ014. The system shall allow the rider application to continuously broadcast GPS coordinates securely to the server.
+REQ015. The system shall provide dispatchers with a live interactive map visually tracking active rider geolocation data across the interface.
+REQ016. The system shall natively integrate a map interface within the customer application visually tracing their specific rider dynamically.
+
+Dispatch Management Module
+The Dispatch Management Module acts as the core traffic controller, handling incoming requests and mapping them securely to fleet riders.
+REQ017. The system shall provide dispatchers with a digital queue interface displaying all incoming untouched errand requests.
+REQ018. The system shall allow the dispatcher to manually assign incoming tasks to active, available riders directly from the queue.
+REQ019. The system shall allow the dispatcher to monitor active errands interactively and update the assignment by reassigning or overriding tasks manually.
+
+Errand Management Module
+The Errand Management Module structures specific transaction logs, locking payment methodologies, user data, and status history into secure read-only records.
+REQ020. The system shall display specific service records grouped logically identically to Pabili, Padala, and Bills Payment containing their securely logged payment boundaries.
+REQ021. The system shall catalogue and visually trace chronological event histories identifying status lifecycles from order creation to final delivery, supporting dynamic search queries.
+
+Rider Management Module
+The Rider Management Module encompasses the mobile workflows governing the active delivery personnel engaged out in the field.
+REQ022. The system shall display assigned inbound missions sequentially to the rider’s mobile interface.
+REQ023. The system shall visually portray the full digital Waybill detailing delivery locations dynamically to the rider.
+REQ024. The system shall display offline-cached Waybill data preventing data loss during zero-connectivity runs in remote barangays.
+REQ025. The system shall allow the rider to update queue availability by explicitly selecting to Accept or Decline (with mandatory reason logging) dispatch assignments directly.
+REQ026. The system shall allow the rider to update the errand progression systematically via explicit status validation buttons (e.g. "Traveling to Pick up", "Purchasing Items", "Delivered").
+REQ027. The system shall allow riders to capture and upload photographic evidence of original receipts directly into the errand log for verification procedures.
+
+Order Management Module
+The Order Management Module transitions the ecosystem from reactive dispatcher-chats into self-service forms driven actively by the customer applications.
+REQ028. The system shall allow authenticated customers to create structured order formulation forms specifically designed for Pabili, Padala, and Bills boundaries.
+REQ029. The system shall allow customers to create and submit quantifiable performance ratings and qualitative narrative reviews for their assigned riders post-delivery.
+REQ030. The system shall rigidly display absolute payment mode selection constraints directly before an errand confirmation executes.
+REQ031. The system shall display a comprehensive digital order slip and receipt directly correlating to the transaction completion.
+
+Customer Registration Module
+The Customer Registration Module serves as a security gateway, stopping informal user ordering behaviors via standardized authentication checks.
+REQ032. The system shall provide a secure registration layout allowing end-users to create authenticated customer accounts.
+REQ033. The system shall display systematic verification prompts establishing contact legitimacy and active credentials before dashboard access is permitted.
+
+Messaging Module
+The Messaging Module implements direct communication paths across the software environment to minimize logistical confusion during operation loops.
+REQ034. The system shall allow Dispatchers and Customers to create and exchange real-time text chats bridging logistical communications.
+REQ035. The system shall allow active Riders and Customers to create and send localized chat messages bypassing dispatcher bottlenecks during delivery conflicts.
+REQ036. The system shall visually display automated payload modules like explicit Merchant Selectors and payment confirmation URLs directly into the chat views.
+
+Notification Management Module
+The Notification Management Module generates alerts pushing automated signals across system statuses directly.
+REQ037. The system shall visually display automated Email or SMS push alerts mapped directly to a customer's primary dispatch assignment.
+REQ038. The system shall display alert pings notifying users natively of rider transitions (e.g. "Arrived at location").
+REQ039. The system shall explicitly display elevated localized warnings to both Dispatchers and Riders specifically upon detection of high-value monetary purchases above the safety threshold.
+
+Report Management Module
+The Report Management Module removes end-of-day settlement blockades by displaying exportable records across all logical timeframes.
+REQ040. The system shall display and securely export generated Sales Reports mapping itemized transactions across daily, weekly, monthly, and yearly intervals.
+REQ041. The system shall display and export Rider Performance Reports visually tracking successful completion rates, times, and customer satisfaction ratings.
+REQ042. The system shall display and export Commission Reports differentiating precisely between percentage variables and flat-fee structures.
+REQ043. The system shall display and export Settlement Reports accurately tracking end-of-day business splits versus rider share divisions.
+REQ044. The system shall display and export Transaction Summary Reports explicitly itemizing records to eliminate manual receipt cross-referencing.

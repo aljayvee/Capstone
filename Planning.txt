@@ -1,0 +1,233 @@
+Activity 1: Project Planning
+Objectives of the activity
+a)	Identify the administrative staff in the proposed project.
+b)	Secure approval to conduct the interview with the business owner and the staff.
+c)	Gather important information about its current process, problems, and system records.
+d)	Identify the objectives of the proposed systems based on the data that has been gathered.
+e)	Prepare the initial project plan and documentation.
+f)	Revise the collected information and project details as needed.
+Description
+In this activity, the proponents will identify the administrative staff involved in the proposed project to ensure that all individuals who are part of the current operations are recognized and considered in the development of the system. The proponents will secure the approval to conduct an interview with the business owner and other involved personnel such as the dispatcher and rider. Through this interview and review of the available records, the proponents will know the objectives of the proposed system and prepare the initial project planning of the documents. Needed revisions will be also made to improve the completeness and precision of the collected data and the project details.
+Person Involved: Proponents, Business Owner, Dispatcher, and Rider
+Resources: Approval letter, Questionnaire, Records and MS Word
+Timeline: Week 1 - 2
+
+Activity 2: Requirement Analysis
+Objectives of the activity
+a)	To analyze the flow of the business process of the proposed system.
+b)	To create a Data Flow Diagram Level 0 and 1 of the proposed system.
+c)	To present the interaction between external entities and the system using a Context Diagram.
+d)	To illustrate the current technical situation of the business.
+Description
+In this activity, the proponents will analyze the business process of the proposed system to gain a clear understanding of how data and transactions flow within the current operations of Sugo Services on the Go. The proponents will create the current technical situation to present the existing condition of the business and identify the areas that needed improvement. After that, we will develop the Data Flow Diagram Level 0 and 1 using LucidChart to illustrate the progress of the data and the major processes that includes in the system. These diagrams will serve as a guide in understanding the requirements of the system and in planning its development properly.
+Person Involved: Developer and System Analyst
+Resources: Laptop, LucidChart, and Internet Connection
+Timeline: Week 2 - 3
+
+Activity 3: Requirement Documentation
+Objectives of the activity
+a)	To identify the functional and non-functional requirements of the proposed system.
+b)	To create the system’s architecture model of the proposed system.
+c)	To document the features and structure of the system clearly.
+Description
+In this activity, the proponents will identify and document the functional and non-functional requirements of the proposed system to establish a clear understanding of what the system should do and how it should perform. After determining these requirements, we will design a low-level prototype or storyboard using Figma to present the possible layout, features, and user interaction of the system. The proponents will also create the system architecture model to illustrate the overall structure of the proposed system and show how its major components are organized and connected.
+Person Involved: Developer and System Analyst
+Resources: Laptop, Figma, and Internet Connection
+Timeline: Week 3 - 4
+
+Activity 4: System Design
+Objectives of the activity
+a)	To create an Activity Diagram of the proposed system.
+b)	To create a Use Case Diagram of the proposed system.
+c)	To illustrate the flow of activities and interactions of users within the system.
+Description
+In this activity, the proponents will create the system design diagrams needed to present the flow and interaction of the proposed system clearly. An Activity Diagram will be developed to illustrate the sequence of activities and processes performed within the system, showing how each task flows from one step to another. Use Case Diagram will be created to identify the users of the system and present how they interact with its different functions and modules. These diagrams will help provide a clearer understanding of the system’s design, structure, and user participation, which will serve as a guide in the development of the proposed system.
+Person Involved: Developer and System Analyst
+Resources: Laptop, Draw.io, and Internet Connection
+Timeline: Week 3 - 5
+
+Activity 5: Database Design
+Objectives of the activity
+a)	To create the Entity-Relationship Diagram defining relationships between users, customers, errands, and transactions.
+b)	To design the MySQL database schema for relational data storage including user accounts and financial records.
+c)	To establish the Firebase Realtime Database structure for live tracking and instant status updates.
+d)	To develop the SQLite local database schema for offline storage on riders devices.
+e)	To prepare comprehensive data dictionaries documenting field names, datatypes, and constraints.
+f)	To ensure database information and integrity for handling one fifty daily transactions.
+Description
+In this activity, the proponents will design the database schema for both MySQL and Firebase to ensure structured storage and real-time synchronization of system data. The Entity-Relationship Diagram will be created to define the relationships between entities such as users, customers, errands, transactions, and reports. The proponents will establish table structures for MySQL to handle relational data including user accounts, customer records, errand histories, and financial transactions with proper normalization to eliminate redundancy. For Firebase, the real-time database structure will be designed to support live tracking of rider locations, instant status updates, and notification triggers. The SQLite local database schema will also be designed to enable offline storage of waybills and errand details on rider devices. Data dictionaries will be prepared to document field names, data types, constraints, and descriptions for all database tables. The design will ensure data integrity, security, and scalability to handle approximately one hundred fifty daily transactions and thirty-eight active riders.
+Persons Involved: Developer and Database Administrator
+Resources: MySQL Workbench, Firebase Console, Draw.io, Laptop, and Internet Connection
+Timeline: Week 5 - 6
+
+Activity 6: Software Development Iteration 1 – User Management Module
+Objectives of the activity
+a)	To develop the authentication system for owner, dispatcher, and rider roles.
+b)	To implement role-based access control distinguishing permissions between administrator and operational users.
+c)	To create user profile management functionalities including account activation and deactivation.
+d)	To integrate secure login mechanism with password encryption and session management.
+Description
+This iteration focuses on developing the User Management Module as the foundation of the system security framework. The proponents will code the backend APIs using Node.js to handle user authentication, authorization, and account management. The frontend interfaces will be developed using Flutter to create responsive login screens, profile management pages, and user administration panels. The module will implement distinct roles: Owner with full system access, Dispatcher with queue and assignment privileges, and Rider with mobile transaction capabilities. The development will include email verification for new accounts, password reset functionalities, and account status toggling for when riders take leave. Firebase Authentication will be integrated for secure credential management, while MySQL will store detailed user profiles and role assignments. Daily stand-up meetings will track progress, with sprint reviews demonstrating login workflows and permission matrices to ensure only authorized users access specific system functions.
+Person Involved: Developer and System Analyst
+Resources: Visual Studio Code, Android Studio, Firebase Authentication, MySQL Server, Github, and Postman
+Timeline: Week 6 - 7
+
+Activity 7: Software Development Iteration 2 – Dispatch Management Module
+Objectives of the activity
+a)	To develop the centralized digital queue for incoming errand requests.
+b)	To implement real-time rider availability tracking showing Available, On an Errand, and Offline statuses.
+c)	To create the errand assignment algorithm matching tasks to the nearest available riders.
+d)	To build the dispatcher interface for monitoring active errands and reassigning tasks when necessary.
+Description
+This iteration develops the core operational hub of the system. The proponents will program the digital queue interface where dispatchers view all incoming Pabili, Padala, and Bills Payment requests with status indicators. The module will integrate Firebase Realtime Database. The assignment logic will consider rider proximity, current workload, and availability status. The dispatcher dashboard will be built as a web interface using Flutter Web, displaying color-coded errand cards and priority flags for high-value transactions. The sprint will include testing the assignment algorithm under simulated load conditions to ensure the system can handle peak transaction volumes without lag.
+Person Involved: Developer and System Analyst
+Resources: Visual Studio Code, Flutter Framework, Firebase Realtime Database, Testing Devices
+Timeline: Week 7 - 9
+
+Activity 8: Software Development Iteration 3 – Tracking Management Module
+Objectives of the activity
+a)	To implement continuous GPS broadcasting from the rider’s mobile device.
+b)	To create the dispatcher live map interface utilizing geolocation data to optimize deployment.
+c)	To integrate real-time rider location mapping for the customer frontend tracking.
+Description
+This iteration focuses exclusively on the Tracking Management Module. The proponents will program the continuous synchronization of GPS coordinates from the rider's smartphone sensors directly to the server architecture. Dispatchers will be provided a live interactive map interface to monitor all active delivery personnel, optimizing task assignments and geographic deployment. On the customer side, Google Maps API will be integrated to allow users to dynamically monitor the exact geographical location and operational status of their assigned rider while the request is being handled. 
+Person Involved: Developer and System Analyst
+Resources: Visual Studio Code, Flutter Framework, Google Maps API, Firebase Realtime Database, GPS Location Services
+Timeline: Week 9 - 11
+
+Activity 9: Software Development Iteration 4 – Rider Management Module
+Objectives of the activity
+a)	To develop the rider mobile interface for accepting and declining errands.
+b)	To implement digital waybill generation with structured address information and landmarks.
+c)	To create the status update workflow from arrival at store through delivery completion.
+d)	To build the photo verification system for receipt and item documentation.
+Description
+This iteration develops the primary mobile interface for the thirty-eight riders. The proponents will program the Flutter-based Android application allowing riders to view available errands, accept assignments with estimated earnings display, and decline tasks with reason logging. The digital waybill feature will generate structured documents containing customer contact information, delivery addresses with specific landmarks, item descriptions, and payment details. The status progression workflow will enable riders to update their status through defined stages. The camera integration will allow riders to photograph original store receipts and purchased items, with automatic timestamp and geolocation tagging for proof of delivery. Offline functionality will be tested to ensure waybill data remains accessible when riders enter barangays with inconsistent internet connectivity.
+Person Involved: Developer and System Analyst
+Resources: Android Studio, Flutter, Firebase Storage, SQLite, Camera API
+Timeline: Week 11 - 15
+
+Activity 10: Software Development Iteration 5 – Service Type Management Module
+Objectives of the activity
+a)	To develop the automated fee calculation engine featuring a 70-peso base delivery rate and 5-peso per kilometer increment.
+b)	To implement the multiple store surcharge logic adding 30 pesos per additional stop.
+c)	To create the grocery commission calculator with threshold detection for the 10% versus 50-peso flat fee rules.
+d)	To build the Non-COD verification logic including the 15-peso or 50-peso tiered processing fees.
+e)	To integrate the Service Type Module (Frontend view) to display fee breakdowns to riders.
+Description
+This iteration develops the financial calculation engine ensuring accurate and consistent billing via the Service Type Module. The proponents will program the distance-based calculation algorithm determining the 70-peso base delivery fee plus 5-peso distance increments within Tacurong City and neighboring municipalities. The multiple store logic will automatically detect and apply the 30-peso surcharge for each additional store location (max 2). The commission engine will apply the grocery purchasing logic: either a 50-peso flat fee or a 10% variable commission. Furthermore, tiered Non-COD processing fees (15 pesos for under 3,000 and 50 pesos for over 3,000) will be programmed alongside a mandatory verification gate. The module will integrate a frontend view to display real-time granular calculations to the riders, preventing customer disputes over final amounts. Extensive testing will validate edge cases such as exact flat fee thresholds and multiple store scenarios.
+Person Involved: Developer and System Analyst
+Resources: Visual Studio Code, Flutter, Mathematical Calculation Libraries
+Timeline: Week 16 – 18
+
+Activity 11: Software Development Iteration 6 – Dashboard Module
+Objectives of the activity
+a)	To develop the analytics dashboard displaying daily errand volume with hourly breakdowns.
+b)	To implement real-time active riders’ status monitoring with Available, On an Errand, and Offline indicators.
+c)	To create financial summary widgets showing accumulated revenue and daily share breakdowns.
+d)	To build comparative performance charts for weekly and monthly trend analysis.
+Description
+This iteration creates a centralized monitoring interface for the business owner. The proponents will develop the Dashboard Module as the primary landing page for administrative users, integrating data visualization components using Flutter Web. The dashboard will display key performance indicators including total daily errands completed, active rider count, and accumulated service fees updated in real-time through Firebase synchronization. The rider status panel will show all thirty-eight riders with color-coded availability states, allowing the owner to quickly assess fleet capacity. Financial widgets will present the running Sugo Share and Rider Share totals throughout the business day, eliminating the need to wait for end-of-day calculations. Comparative charts will visualize performance trends across weeks and months. The interface will be optimized for both desktop viewing in the office and mobile access when the owner is off-site.
+Person Involved: Developer and System Analyst
+Resources: Visual Studio Code, Flutter Web, Firebase Realtime Database, Chart, Dashboard UI
+Timeline: Week 18 - 20
+
+Activity 12: Software Development Iteration 7 – Customer Registration Module
+Objectives of the activity
+a)	To develop the Customer Registration interface allowing users to securely create verified profiles.
+b)	To implement secure login logic distinct from the operational roles.
+c)	To create profile management structures capturing contact details and preferred addresses.
+Description
+This iteration develops the registration gateway for the customer-facing mobile application interface. The Customer Registration Module will be programmed using Flutter to securely process account creation algorithms, requiring verified contact details. Firebase Authentication will be integrated to securely manage customer credentials alongside the MySQL database serving as the repository for their detailed profiles. This standalone component acts as the secure entry point before customers can access any ordering features.
+Person Involved: Developer, UI/UX Designer, Sample Customer’s Data.
+Resources: Flutter Framework, Firebase Authentication, Testing Devices
+Timeline: Week 19 – 21
+
+Activity 13: Software Development Iteration 8 – Order Management Module
+Objectives of the activity
+a)	To implement the Order Management interface supporting custom requests like Pabili, Padala, and Bills Payment.
+b)	To create the automated digital order slip generation system upon transaction confirmation.
+c)	To integrate payment modality handling including Cash on Delivery, GCash, and Bank Transfer.
+d)	To implement the functionality for customers to submit post-errand rider performance ratings and feedback.
+Description
+This iteration transitions the business from reactive dispatcher-mediated ordering to proactive customer self-service. The Order Management Module will provide structured forms for verified customers to create custom service orders, select associated merchants, handle strict payment limits and methods, and generate digital order slips automatically upon checkout. Once the errand task is marked fully completed, the module will prompt the customer to submit performance ratings and narrative reviews for their assigned rider, which will be logged directly into the system database. 
+Person Involved: Developer, UI/UX Designer
+Resources: Flutter Framework, PDF Generation Libraries, Payment Gateway Integration Tools (PayMongo), Testing Devices
+Timeline: Week 21 – 23
+
+Activity 14: Software Development Iteration 9 – Merchant Category Module
+Objectives of the Activity
+a)	To develop the merchant category management interface enabling hierarchical category creation and organization.
+b)	To implement the merchant directory functionality capturing comprehensive establishment details and status management.
+c)	To create the dispatcher merchant selection interface integrating pre-registered establishments into errand creation workflows.
+d)	To build the rider-facing merchant information display within the digital waybill structure.
+e)	To develop merchant analytics reporting showing transaction volumes and category performance metrics.
+Description
+This iteration develops the Merchant Category Module establishing a structured directory system for all partner establishments riders visit during errand tasks. The proponents will program the administrative interface allowing the owner to create and organize merchant categories using a hierarchical tree structure. The merchant directory functionality will capture comprehensive establishment details including registered business name, complete address, landmark descriptions for rider navigation, operating hours, and contact information. The module will implement status management controls allowing the administrator to activate or deactivate merchant entries; deactivated merchants will be excluded from dispatcher selection options while maintaining historical associations for reporting continuity.
+Person Involved: Developer and System Analyst
+Resources: Visual Studio Code, Flutter Framework, Node.js, MySQL Workbench, Firebase Console, and Testing Devices
+Timeline: Week 24 – 26
+
+Activity 15: Software Development Iteration 10 – Messaging Module
+Objectives of the activity
+a)	To create a chat messaging interface for the customer.
+b)	To create a chat messaging interface for the dispatcher.
+c)	To create a chat messaging interface for the rider.
+d)	To develop real-time message communication allowing seamless coordination between the dispatcher, customer, and rider.
+e)	To integrate merchant and payment selection shortcut buttons within the chat flow.
+Description
+This iteration develops the Messaging Module. The proponents will program the chat logic to allow customers to communicate with dispatchers to clarify details of requested errands, as well as enabling riders to communicate swiftly with customers regarding any changes or issues during service. The messaging module consists of real-time Firebase-backed services allowing users to communicate directly to each other using a stable internet connection. From the dispatcher’s view, payment options and errand IDs will be tightly integrated into the chat interface. On the customer side, modal pop-up windows will appear seamlessly bridging the chat and the Order Management forms.
+Person Involved: Developer and System Analyst
+Resources: Visual Studio Code, Flutter Framework, Firebase Database, Testing devices, and Internet.
+Timeline: Week 26 - 31
+
+Activity 16: Software Development Iteration 11 – Notification Module
+Objectives of the activity
+a)	To implement local caching of complete Digital Waybill data to rider device storage.
+b)	To enable offline viewing capabilities for delivery instructions when disconnected.
+c)	To create automatic synchronization protocols that upload queued local data upon internet connectivity restoration.
+d)	To develop automated Email and SMS notifications alerting customers when a rider is assigned and en route.
+e)	To create localized in-app alert triggers informing assigned riders of high-value transactions.
+Description
+This iteration focuses on dual-channel communication capabilities encompassing offline data persistence and real-time alerts via the Notification Module. The proponents will program offline-first functionality using SQLite and WorkManager to cache complete waybill information locally on rider devices. For customer communication, the Notification Module will integrate Firebase Cloud Messaging and Email/SMS gateway APIs to send automated push confirmations when riders are dispatched or update their backend statuses (e.g., "Item Purchased"). The system will also trigger immediate notifications to rider devices whenever high-value transactions are initiated. This module ensures operational continuity despite telecommunication infrastructure limitations while providing critical automated status alerts.
+Person Involved: Developer and System Analyst
+Resources: Flutter, Firebase Cloud Messaging, SQLite, Email API Gateway, and Test Device in low connectivity areas
+Timeline: Week 31 – 33
+
+Activity 17: Software Development Iteration 12 – Errand Management Module
+Objectives of the activity
+a)	To develop the specific centralized records of service types including Pabili, Padala, and Bills Payment.
+b)	To record all chosen payment methods handled securely across transactions.
+c)	To create a dynamic search interface filtering errands by ID, task, service type, and customer name.
+d)	To implement historical record tracking for both successful tasks and cancelled transactions.
+Description
+This iteration reinforces the Errand Management Module to centrally record, validate, and catalog all incoming data accurately. The system will display these records to the owner and dispatcher, providing comprehensive oversight of every transaction handled in the system. The developers will use Node.js and MySQL tables to structure the data chronologically, mapping statuses, customer details, and final transaction amounts. Additionally, the backend view for dispatchers will accommodate manual review functions and robust historical logs to track both successfully dispatched errands and order cancellations, ensuring administrative transparency.
+Person Involved: Developer, System Analyst
+Resources: Laptop, Internet, Node.js, Camera
+Timeline: Week 33 - 37
+
+Activity 18: Software Development Iteration 13 – Report Management Module
+Objectives of the activity
+a)	To develop the automated Sales Report with daily, weekly, and monthly aggregations.
+b)	To implement the Rider Performance Report calculating delivery times and aggregating customer ratings.
+c)	To create the Commission Report distinguishing between 10% variable and 50-peso flat calculations.
+d)	To build the Settlement Report automating end-of-day business versus rider share division.
+e)	To develop the Transaction Summary Report to eliminate manual receipt cross-referencing.
+Description
+This iteration focuses on eliminating the manual three-hour end-of-day settlement process through the Report Management Module. The proponents will program report generation engines using Node.js to calculate totals. The Sales Report will display revenue distributions across Pabili, Padala, and Bills Payment. The Rider Performance Report will rank riders by completed tasks, average response times, and expressly calculate their average customer satisfaction ratings. The Commission Report will automatically itemize grocery errands with exact thresholds and display multiple-store 30-peso surcharges. The Settlement Report will replace manual calculations by systematically mapping the final Sugo Share against the Rider Share. Finally, the newly implemented Transaction Summary Report will produce automated daily itemized summaries of all transactions to safely reconcile daily cash. All reports will be strictly exportable as PDF documents.
+Person Involved: Developer, System Analyst
+Resources: Visual Studio Code, MySQL, PDF Generation Libraries, and Chart.
+Timeline: Week 37 - 40
+
+Activity 19: System Testing
+Objectives of the activity
+a)	To conduct unit testing for individual modules ensuring function-level correctness across specific rates and thresholds.
+b)	To perform integration testing verifying communication between frontend, backend, and database components.
+c)	To perform integration testing of the continuous GPS real-time syncing via the Tracking Management Modules.
+d)	To test offline functionality and data synchronization in areas with intermittent connectivity.
+e)	To conduct a comprehensive security review of user verifications and access control.
+Description
+This final activity encompasses comprehensive system testing and quality assurance before deployment. The developer and system analyst will conduct unit testing using Test-Driven Development principles to verify that functions such as the 70-peso base fee calculators, Non-COD fees, status updates, and user authentications operate perfectly. Integration testing will examine data flow between the Flutter frontends, Node.js backend, MySQL database, and Firebase real-time geolocation services for the Tracking modules. Load testing will simulate elevated concurrent transactions to verify system stability during peak business hours. Performance trials will include test routing and verifying that customer rating feedbacks map accurately to the Rider Performance Reports. Financial validation will compare the automated Settlement and Transaction Summary Reports against manual computations for a full business day to ensure zero discrepancies. 
+Person Involved: Developer, Quality Assurance Tester, and System Analyst
+Resources: Testing Devices, Jest, Postman, Staging Environment, Test Cases Documentation
+Timeline: Week 40 – 45

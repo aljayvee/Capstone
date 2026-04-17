@@ -1,0 +1,46 @@
+Database Normalization Explanations (Table 44 to Table 69)
+
+Pabili Table – 1st Normal Form (Table 44)
+Table 44 presents the Pabili table in its first normal form. The unnormalized Pabili table contained item name, date created, quantity, and amount without a unique record identifier. To convert it into 1NF, a primary key "pabili_id" was introduced and all field values were ensured to be atomic, meaning each column holds only one indivisible piece of data per record. This satisfies the requirement of the first normal form.
+
+Pabili Table – 2nd Normal Form (Table 45 – Pabili, Table 46 – Pabili Details)
+Tables 45 and 46 present the Pabili and Pabili Details tables in their second normal form. To convert Table 44 into 2NF, the item details were separated into a dedicated "Pabili Details" table to remove partial dependencies. The main Pabili table retains only the date created and quantity referenced by the "pabili_id," while the Pabili Details table holds the item-level records linked through "pabili_details_id." All non-key attributes in both tables are now fully functionally dependent on their respective primary keys.
+
+Pabili Table – 3rd Normal Form (Table 47 – Pabili, Table 48 – Pabili Details)
+Tables 47 and 48 represent the Pabili and Pabili Details tables in their third normal form. The Pabili 3NF table has no transitive dependency. All attributes including "Date_created," "Quantity," and "Pabili_details_id" directly depend on the primary key "pabili_id." In the Pabili Details 3NF table, all attributes directly depend on the "pabili_details_id" primary key with no indirect relationships between non-key fields, confirming that the third normal form has been fully achieved for the Pabili module.
+
+Padala Table – Unnormalized (Table 49)
+Table 49 is the unnormalized Padala table. It contains item name, date created, quantity, and amount data stored without a unique primary key identifier. This structure makes each record ambiguous and introduces the risk of data redundancy, violating the foundational rules of the normalization process.
+
+Padala Table – 1st Normal Form (Table 50)
+Table 50 presents the Padala table in its first normal form. To convert Table 49 into 1NF, a primary key "padala_id" was assigned to each record and all attributes were verified to be atomic, ensuring that every field contains only a single, indivisible value. The item name, quantity, date created, and amount are each stored in their own distinct column to meet the requirements of the first normal form.
+
+Padala Table – 2nd Normal Form (Table 51 – Padala, Table 52 – Padala Details)
+Tables 51 and 52 represent the Padala and Padala Details tables in their second normal form. To convert Table 50 into 2NF, the item-level data was extracted into a separate "Padala Details" table to eliminate partial dependencies. The main Padala table stores summary data identified by "padala_id," while the Padala Details table holds the specifics of each item linked through "padala_details_id." All non-key attributes in each table are now fully dependent on their respective primary keys.
+
+Padala Table – 3rd Normal Form (Table 53 – Padala, Table 54 – Padala Details)
+Tables 53 and 54 represent the Padala and Padala Details tables in their third normal form. The Padala 3NF table contains no transitive dependency. All non-prime attributes such as "Date_created," "Quantity," and "padala_details_id" depend directly on the primary key "padala_id." Similarly, in the Padala Details 3NF table, all stored attributes depend directly on "padala_details_id," ensuring that neither table contains any indirect relationships between non-key attributes, which confirms that they meet all the requirements of the third normal form.
+
+Bills Payment Table – Unnormalized (Table 55)
+Table 55 is the unnormalized Bills Payment table. It violates the first normal form because the "Name" column is not atomic, combining the customer's first name, middle name, and last name into a single field. Additionally, the bill type is stored directly alongside the payment record without a separate identifier, creating potential redundancy and inconsistency in the data.
+
+Bills Payment Table – 1st Normal Form (Table 56)
+Table 56 presents the Bills Payment table in its first normal form. To convert Table 55 into 1NF, the non-atomic "Name" column was decomposed into three separate fields: "Firstname," "Middlename," and "Lastname." A primary key "Bill_id" was also introduced to uniquely identify each record. All attributes now contain single, atomic values satisfying the requirements of the first normal form.
+
+Bills Payment Table – 2nd Normal Form (Table 57 – Bills Payment, Table 58 – Bill Payment Details, Table 59 – Bill Type)
+Tables 57, 58, and 59 represent the Bills Payment, Bill Payment Details, and Bill Type tables in their second normal form. To convert Table 56 into 2NF, the "Bill_type" attribute was extracted into a separate "Bill Type" table with a "Bill_type_id" primary key. A "Bill Payment Details" table was also created to hold the complete billing specifics for each record. This decomposition removes partial dependencies and ensures that all non-key attributes in each table are fully functionally dependent on their respective primary keys.
+
+Bills Payment Table – 3rd Normal Form (Table 60 – Bills Payment, Table 61 – Bill Payment Details, Table 62 – Bill Type)
+Tables 60, 61, and 62 represent the Bills Payment, Bill Payment Details, and Bill Type tables in their third normal form. All transitive dependencies have been removed from these tables. In the Bills Payment 3NF table, all attributes including "Due_date," "amount," and "Bill_type_id" depend directly on the primary key "Bill_id." In the Bill Payment Details and Bill Type tables, the respective non-key attributes such as "Bill_type_name" also depend solely on their own primary keys, confirming that all three tables satisfy the requirements of the third normal form with no indirect relationships between any non-key fields.
+
+Dispatch Table – Unnormalized (Table 66)
+Table 66 is the unnormalized Dispatch table. It violates the first normal form because both the "Dispatcher_name" and "Rider_name" columns are non-atomic, merging the first name, middle name, and last name of both the dispatcher and the rider into a single combined field respectively. This prevents efficient querying of individual name components and introduces data integrity risks.
+
+Dispatch Table – 1st Normal Form (Table 67)
+    Table 67 presents the Dispatch table in its first normal form. To convert Table 66 into 1NF, the non-atomic "Dispatcher_name" and "Rider_name" columns were each decomposed into their respective atomic components. The dispatcher name was split into "Dispatcher_firstname," "Dispatcher_middlename," and "Dispatcher_lastname," while the rider name was similarly separated into "Rider_firstname," "Rider_middlename," and "Rider_lastname." Each field in the record now holds a single indivisible value, satisfying the atomicity requirement of the first normal form.
+
+Dispatch Table – 2nd Normal Form (Table 68)
+Table 68 presents the Dispatch table in its second normal form. To convert Table 67 into 2NF, the repeated rider name and rider status fields were replaced with "Rider_id" and "Rider_status_id" as foreign key references, eliminating the partial dependencies that existed in the 1NF version. All remaining non-key attributes such as "Dispatcher_firstname," "Dispatcher_middlename," "Dispatcher_lastname," "Contact_no," and "Dispatch_time" are now fully functionally dependent on the primary key "Dispatcher_id," with no attribute depending on only a portion of the key.
+
+Dispatch Table – 3rd Normal Form (Table 69)
+Table 69 represents the Dispatch table in its final third normal form. The Dispatch 3NF table has no transitive dependency. All non-prime attributes including "Dispatcher_firstname," "Dispatcher_middlename," "Dispatcher_lastname," "Contact_no," "Dispatch_time," "Rider_id," and "Rider_status_id" depend directly and solely on the primary key "Dispatcher_id." There are no indirect relationships between any non-key attributes in this table, confirming that it satisfies all the requirements of the third normal form and ensuring the integrity and efficiency of all dispatch-related data within the system.

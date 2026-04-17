@@ -1,0 +1,34 @@
+Objectives
+Generally, this study aimed to develop a Mobile-based Errand Service Management System for Sugo Services On the Go to automate errand tracking and financial reporting. Specifically, this study aimed to accomplish the following specific objectives:
+
+1. Backend Modules for Owner
+*   Dashboard Module: Display analytics regarding total daily errands completed, total active riders, and real-time income summaries showing accumulated service fees throughout the day.
+*   User Management Module: Handle the secure creation, storage, and access control of user accounts with distinct roles for the owner, dispatchers, and riders.
+*   Service Type Module: Automate the backend computation algorithms for total bills, explicitly programming the 70-peso base plus per-kilometer distance fees, 30-peso multiple store surcharges, 10% versus 50-peso grocery rules, and tiered Non-COD processing fees.
+*   Merchant Category Module: Manage the system's database of merchant entries, associating categories with errand records and updating store availability statuses.
+*   Reports Management Module: Process and generate comprehensive analytical data for the owner. This includes the following sub-modules:
+    *   Sales Report: Display transaction totals (daily, weekly, monthly, yearly), breakdown by service type, peak hour analysis, and revenue distributions.
+    *   Rider Performance Report: List individual rider performance metrics including completed errand counts, average delivery times, average customer satisfaction ratings, and document customer interaction logs.
+    *   Commission Report: Provide a detailed breakdown of grocery errand commissions, variable versus flat fees, multiple surcharges, and total rider commission revenue per period.
+    *   Settlement Report: Automatically calculate the end-of-day settlement process, explicitly displaying final share allocations for business revenue.
+    *   Transaction Summary Report: Produce automated daily itemized summaries of all transactions to eliminate manual receipt cross-referencing and safely reconcile daily cash.
+*   Tracking Management Module: Provide a real-time overview map to safely monitor all active delivery personnel across the entire operation.
+
+2. Backend Modules for Dispatcher
+*   Dispatch Management Module: Manage the centralized digital queue of incoming errand requests, automate the generation of digital waybills, and process assignments.
+*   Errand Management Module: Centrally record, validate, and catalog all incoming service types (Pabili, Padala, Bills Payment) and chosen payment methods for verification.
+*   Tracking Management Module: Compute and display active dispatch progress on a live map interface to optimize task assignments and allow intervention if delays occur.
+
+3. Frontend Modules for Rider
+*   Rider Management Module: Provide a mobile interface for available riders to view assigned errands, accept or decline tasks, securely capture and upload receipt images, update errand status progression in the system databases, and cache digital waybill data for offline viewing.
+*   Service Type Module: Display an automatically calculated fee breakdown for the errand, identifying base fees, surcharges, commissions, and the final total to collect.
+*   Notification Module: Trigger automated system alerts directly to the assigned rider whenever high-value transactions are initiated.
+*   Tracking Management Module: Process and securely sync the rider's device GPS coordinates continuously to the server architecture in real-time.
+*   Messaging Module: Provide an integrated chat interface enabling the rider to communicate swiftly with customers regarding any changes or issues during the service.
+
+4. Frontend Modules for Customer
+*   Customer Registration Module: Provide an intuitive mobile registration screen allowing new customers to securely create their accounts and profile information upon opening the app.
+*   Order Management Module: Deliver an interactive interface guiding customers to select merchants, build order lists, safely choose payment options, automatically generate digital order slips, and submit post-errand rider performance ratings.
+*   Notification Module: Trigger automated Email or SMS notifications to the customer whenever the rider's status is updated (e.g., "Item Purchased" or "En Route").
+*   Tracking Management Module: Provide a live interactive map enabling customers to trace the real-time geographic location and continuously view the operational status of their assigned rider.
+*   Messaging Module: Provide a built-in chat user interface enabling customers to smoothly communicate with dispatchers regarding specific service requests.
